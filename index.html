@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Eye Follow — Demo</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="logo">EyeFollow</h1>
+        <nav class="nav">
+          <a href="#features">Features</a>
+          <a href="#demo">Demo</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <h2>One eye that watches the cursor.</h2>
+            <p class="lead">A small playful effect — follows your mouse, but politely looks away while you type passwords.</p>
+            <div class="actions">
+              <a class="btn" href="#demo">Try Demo</a>
+              <a class="btn secondary" href="#features">Learn More</a>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="card animate-float">
+              <h3>Quick Login</h3>
+              <form class="login-form" id="demo-login" autocomplete="off">
+                <label>
+                  Username
+                      <input type="text" name="user" placeholder="you@example.com" value="user@example.com">
+                </label>
+                <label>
+                  Password
+                  <input type="password" name="pass" placeholder="Enter password">
+                </label>
+                <button class="btn" type="submit">Sign in</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="features container">
+        <h3>Features</h3>
+        <div class="grid">
+          <div class="feature">
+            <h4>Single Eye</h4>
+            <p>Minimal, non-intrusive single eye placed in the corner.</p>
+          </div>
+          <div class="feature">
+            <h4>Polite Behavior</h4>
+            <p>The eye stops following when password fields are focused so it won't stare at your password.</p>
+          </div>
+          <div class="feature">
+            <h4>Smooth Animations</h4>
+            <p>Fast, lightweight movement with subtle floating visuals.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="demo" class="demo container">
+        <h3>Demo Login</h3>
+        <div class="demo-grid">
+          <div class="card demo-login">
+            <h4>Sign in to unlock code</h4>
+            <form id="demo-login-main" class="login-form" autocomplete="off">
+              <label>
+                Username
+                <input type="text" name="user" placeholder="you@example.com" required value="user@example.com">
+              </label>
+              <label>
+                Password
+                <input type="password" name="pass" placeholder="Enter password" required>
+              </label>
+              <div style="display:flex;gap:10px;align-items:center">
+                <button class="btn" type="submit">Sign in</button>
+                <span id="demo-msg" style="color:var(--muted);font-size:0.9rem"></span>
+              </div>
+            </form>
+          </div>
+
+          <div class="card demo-codes" id="code-area">
+            <h4>Copy-able Code Snippets</h4>
+            <p class="muted">Sign in to enable copy buttons.</p>
+            <div class="code-item">
+              <pre><code id="snippet-js">// Example: eye movement (clientX/clientY)
+function moveEyes(clientX, clientY) {
+  /* ... */
+}
+</code></pre>
+              <button class="copy-btn" data-target="snippet-js" disabled>Copy</button>
+            </div>
+
+            <div class="code-item">
+              <pre><code id="snippet-css">.pupil { transition: none; }</code></pre>
+              <button class="copy-btn" data-target="snippet-css" disabled>Copy</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>Made with a playful eye — demo site.</small>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
